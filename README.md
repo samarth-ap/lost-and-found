@@ -5,34 +5,27 @@
   </picture>
 </p>
 
-**Lose the thread in a lecture? Tap once and get back on track in under a minute.**
+You zone out for a minute in lecture, and by the time you're back you have no idea what's going on. Lost and Found gives you a button for that. Tap it and you get a quick recap of what the professor just said.
 
-`Next.js` `React` `TypeScript` `Postgres / SQLite` `Claude API`
+We made this for UW AI Collective's Project Cycles. It's built with Next.js, TypeScript and the Claude API, with Postgres or SQLite for the data.
 
-Built for UW AI Collective's Project Cycles.
+## How it works
 
-## How it goes
+The professor records the lecture in the app, and it gets transcribed while they talk. When you tap **Lost**, an AI tutor that's been following along catches you up, and you can keep asking it questions if you're still confused.
 
-1. **The professor records the lecture in the app.** It is transcribed as they speak.
-2. **A student gets lost and taps the red button.** An AI tutor that has followed the lecture up to that second replies with a short recap. They can keep asking if that isn't enough.
-3. **Every tap lands on one shared timeline.** After class, the professor sees where people got lost and what they asked, without names, and publishes a short clarification for each spot.
-4. **Students get a study plan from their own lost moments,** plus a concept map of the lecture.
-
-## For students
-
-![Three phone screens: a study plan, a lecture's confusion chart, and a concept map](docs/student.png)
-
-## For professors
+After class, the professor can see which parts lost the most people and what they were asking about, and can post a short explanation for those parts. They never see who tapped.
 
 ![The professor's view of a lecture, with peaks where students got lost and the questions they asked](docs/insights.png)
 
-<sub>Screens show the seeded demo class, not real students.</sub>
+Students get a study plan based on where they got lost, plus a concept map of the lecture.
+
+![Three phone screens: a study plan, a lecture's confusion chart, and a concept map](docs/student.png)
+
+<sub>These are from our demo class, not real students.</sub>
 
 ## Privacy
 
-- Professors see counts and grouped questions, never who tapped Lost or who asked what.
-- Tutor chats and study plans are visible only to the student, who can download or delete their chats.
-- Lecture audio is deleted on the class's end-of-term date.
+Nobody would tap the button if the professor could see it was them, so professors only get counts and grouped questions. Your chats and study plan are only visible to you, and you can download or delete your chats. Lecture audio gets deleted at the end of the term.
 
 ## Quick start
 
@@ -62,12 +55,12 @@ To try a **live lecture** without a microphone, run `npm run simulate` in a seco
 | `npm run simulate` | A live demo lecture (`-- --at 5` to start 5 minutes in) |
 | `npm run typecheck` / `npm run lint` | Checks |
 
-Without an AI key the app still runs, but the tutor quotes what the professor just said instead of explaining it.
+You can run it without an AI key, but the tutor will just quote the professor instead of explaining anything.
 
-## More detail
+## Everything else
 
-The **[full guide](docs/GUIDE.md)** covers [every screen](docs/GUIDE.md#whats-in-the-app), [how it works](docs/GUIDE.md#how-it-works), [configuration and sign-in keys](docs/GUIDE.md#configuration), [testing on real phones](docs/GUIDE.md#using-real-phones), [deploying to Vercel](docs/GUIDE.md#deploying-vercel) and [what isn't built yet](docs/GUIDE.md#not-built-yet).
+The [full guide](docs/GUIDE.md) goes through [every screen](docs/GUIDE.md#whats-in-the-app), [setting up sign-in](docs/GUIDE.md#configuration), [testing on real phones](docs/GUIDE.md#using-real-phones), [deploying](docs/GUIDE.md#deploying-vercel) and [what we haven't built yet](docs/GUIDE.md#not-built-yet).
 
 ## Team
 
-Shravya Maloo, [Samarth Appalabattula](https://github.com/samarth-ap) and [Daniel](https://github.com/danielZzhg).
+Shravya Maloo, [Samarth Appalabattula](https://github.com/samarth-ap) and [Daniel](https://github.com/danielZzhg)
